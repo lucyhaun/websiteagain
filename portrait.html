@@ -8,50 +8,53 @@
     <meta charset="UTF-8">
     <meta name="viewPort" content="width=device-width, initial-scale=1.0">
     <title>Camera</title>
+    <script src="navigation.js" defer></script>
 </head>
     <style>
          p { padding-left:30px; 
         padding-right: 30px; 
-       color: rgb(87, 87, 87);
+       color: var(--muted);
        margin-bottom: 0px;
-       font-size: 15px;}
+       font-size: 14px;}
     h2 { padding-left: 30px; 
-       color: rgb(54, 54, 54);
-       font-size: 18px;}
-    h1 {color: gray;}
+       color: var(--muted);
+       font-size: 15px;}
+    h1 {color: #5b5954;}
     body {
     margin: 0;
-    padding: 20px;
-    background: #f3f3f3;
+    padding: clamp(18px, 4vw, 42px);
+    background: var(--paper);
     }
 
     .gallery {
-    column-count: 4;
-    column-gap: 15px;
+    width: min(100%, 960px);
+    margin: 0 auto;
+    columns: 3 210px;
+    column-gap: 16px;
     }
 
     .gallery img {
     width: 100%;
     height: auto;
     display: block;
-    margin-bottom: 15px;
+    margin-bottom: 16px;
     break-inside: avoid;
-    border-radius: 8px;
+    border-radius: 2px;
     }
 
 /* Tablet */
 @media (max-width: 600px) {
     .gallery {
-        column-count: 2;
+        columns: 2 140px;
     }
 }
 
     .fade-image {
     opacity: 0;
-    transform: translateY(50px);
+    transform: translateY(12px);
     transition:
-    opacity 3s ease,
-    transform 3s ease;
+    opacity .65s ease,
+    transform .65s ease;
     }
 
     .fade-image.visible {

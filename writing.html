@@ -8,23 +8,29 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Journal</title>
-    </head>
+        <script src="navigation.js" defer></script>
+</head>
     <style>
     p { padding-left:30px; 
         padding-right: 30px; 
-       color: rgb(87, 87, 87);
-       margin-bottom: 0px;
-       font-size: 15px;}
-    h2 { padding-left: 30px; 
-       color: rgb(56, 56, 56);
-       font-size: 18px;}
-    h1 {color: gray;}
+       color: #4f4d48;
+       margin: 0 auto;
+       font-size: 15px;
+       line-height: 1.8;}
+    h2 { margin: 0 0 28px;
+       color: var(--ink);
+       font-size: 19px;}
+    h1 { color: #5b5954; }
 
     body {
     margin: 0;
-    padding: 20px;
-    background: #f3f3f3;
+    padding: clamp(18px, 4vw, 42px);
+    background: var(--paper);
     }
+    .b { max-width: 800px; }
+    .b > div { max-width: 720px; margin: 0 auto; text-align: left; }
+    p b { color: var(--ink); font-family: var(--serif); font-size: 16px; font-weight: 500; }
+    @media (max-width: 600px) { .b { width: calc(100% - 32px); } }
     </style>
     <body>
     <div class="b">

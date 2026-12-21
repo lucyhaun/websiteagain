@@ -13,20 +13,20 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Artwork</title>
     <style>
-    h2 { text-align: left;}
-    h1 {color: gray;}
+    h2 { text-align: left; color: var(--muted); }
+    h1 { color: #5b5954; }
 
     body {
     margin: 0;
-    padding: 20px;
-    background: #f3f3f3;
+    padding: clamp(18px, 4vw, 42px);
+    background: var(--paper);
     }
      .fade-image {
     opacity: 0;
-    transform: translateY(50px);
+    transform: translateY(12px);
     transition:
-    opacity 3s ease,
-    transform 3s ease;
+    opacity .65s ease,
+    transform .65s ease;
     }
 
     .fade-image.visible {
@@ -34,17 +34,19 @@
     transform: translateY(0);
     }   
      .gallery {
-    column-count: 2;
-    column-gap: 15px;
+    width: min(100%, 880px);
+    margin: 0 auto;
+    columns: 2 300px;
+    column-gap: 18px;
     }
 
     .gallery img {
     width: 100%;
     height: auto;
     display: block;
-    margin-bottom: 15px;
+    margin-bottom: 18px;
     break-inside: avoid;
-    border-radius: 8px;
+    border-radius: 2px;
     }
 
 /* Tablet */
@@ -55,7 +57,8 @@
 }
 
     </style>
-    </head>
+        <script src="navigation.js" defer></script>
+</head>
     <body>
         <div class="b">
             <h1>
@@ -74,8 +77,8 @@
                   
                     <img src="nov3.jpg">  
                 
-                    <img src="artworkfiles/twop.jpg" style="display: inline-block; width: 49.5%">
-                    <img src="artworkfiles/onep.jpg" style="display: inline-block; width: 49.5%">
+                    <img src="artworkfiles/twop.jpg">
+                    <img src="artworkfiles/onep.jpg">
                             
                              
                 </div>
